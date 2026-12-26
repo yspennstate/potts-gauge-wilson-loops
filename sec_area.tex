@@ -1,0 +1,127 @@
+\section{From a nonzero period to the area rate}\label{sec:area}
+The local labels must agree along any path of good blocks, after
+accounting for the shift. We use this constraint to locate a connected
+set where the labels need not agree and then estimate the cost of that set.
+
+\subsection{A connected set of bad blocks}
+\phantomsection\label{def:bad}
+Under the ordinary torus law $\phi_L$, on $\mathcal C$ call a block bad if it is deficient or belongs to
+a rough pair, and good otherwise. For $N$ prescribed blocks,
+\begin{equation}\label{eq:bad}
+ \phi_L(\mathcal C,\ \text{all prescribed blocks bad})
+ \le e^{-b_M N},\qquad b_M\longrightarrow\infty\quad(M\to\infty).
+\end{equation}
+Assign one reason to each block, with at most $7^N$ choices. If at
+least half cite deficiency, discard compatibility and apply
+Lemma~\ref{lem:deficient}. Otherwise at least $N/4$ distinct pairs are
+cited, since a pair has two ends. Greedy selection retains at least
+$N/48$ disjoint pairs, removing at most twelve per choice. Use the rough
+pair estimate and ignore all other reasons. Both bounds absorb $7^N$
+as $M$ grows.
+
+\phantomsection\label{def:good}
+In each block use the original frame. For a good block $Q$ and
+an incident pair $W_0$, temporarily use the common frame. Jensen gives
+\[
+ \norm{S_Q-S_{W_0}}^2\le\eta |W_0|/|Q|\le16\eta .
+\]
+At least half the volume of $Q$ is clean, so at least one clean tile
+has squared distance from $S_{W_0}$ at most $32\eta$.
+Both distances are at most $\delta$. The clean tile estimate puts
+$S_Q$ within $3\delta$ of a unique label, also after returning to the
+original frame. Two adjacent good block means are within $2\delta$
+in a common frame. Their labels there coincide since $8\delta<\theta$.
+They therefore refer to the same component. Write $l_Q$ for the
+residue of the label in the original frame and $\alpha'$ for the
+unit third-direction seam on the coarse torus of side $k$.
+Passing from $Q$ to $Q'$ in a common frame subtracts the increment
+$\alpha'_{QQ'}$ from the second residue relative to the first. Thus
+$l_{Q'}-l_Q=\alpha'_{QQ'}$ on good edges.
+
+\phantomsection\label{def:wall}
+Extend $l$ arbitrarily over bad blocks. The cochain
+$\xi=\alpha'-dl$ vanishes on good edges, has zero sum on squares and
+sums to one on every vertical coordinate circuit. Split it into pieces
+by the star components of the bad blocks, assigning each remaining
+edge to the component of a bad endpoint. Two bad endpoints belong
+to the same component. All bad corners on a square are star neighbors (Figure~\ref{fig:wall}), so the restriction of each piece to a square is either the full
+restriction of $\xi$ or zero. Thus each piece is closed. Its sum on
+a vertical circuit is independent of the circuit, by adding the square
+equations in the strip between adjacent circuits, where the transverse
+edges cancel. One piece has nonzero sum, since the total is one in $G$.
+Its component must meet all $k^2$ disjoint vertical circuits.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.84\linewidth]{figures/wall.pdf}
+\caption{A section of a possible supporting set for the
+residual cochain. Diagonally opposite bad corners of a square belong
+to the same star component. The vertical circuits close through the
+periodic boundary.}\label{fig:wall}
+\end{figure}
+
+A connected set of at least $k^2$ blocks contains a connected subset of
+exactly $k^2$, by adding one neighbor at a time. Such a subset can be
+visited by a walk of $2(k^2-1)$ steps traversing a spanning tree twice.
+There are $26$ possible star steps. By~\eqref{eq:bad},
+\[
+ \phi_L(\mathcal C)\le k^3 26^{2(k^2-1)}e^{-b_M k^2}.
+\]
+Fix $M$ with $b_M>2\log26+1$. Since $k\ge L/(2M)$ for large $L$,
+this proves~\eqref{eq:wall} at regular $p$. For any $p>p_c$ choose
+a regular parameter strictly between them. Compatibility is decreasing
+in the bonds, so comparison gives~\eqref{eq:wall} at $p$ as well.
+
+\subsection{Tiling the seam}
+\phantomsection\label{def:transfer}
+Fix $R$ and a finite free box $B$ containing it in its interior.
+Choose an arbitrarily large even common multiple $L$ of $m,n$ so
+each copy of $B$ with its adjacent exterior cubes embeds in the torus.
+Orient the primal cross section dual to the seam so that its dual
+cochain is $\alpha$. Tile it with $L^2/A$ translates of $R$ as in Figure~\ref{fig:tiling}.
+For each tile ask for a filling using open faces in the translated box.
+Every dual vertex corresponding to an internal cube has all its incident
+bonds among those tested. Conditioning on the other torus bonds can
+therefore identify only exterior endpoints. Full identification gives
+the dual law of the free box and maximizes the missing bonds. Each
+filling event is decreasing in those bonds, so its torus probability
+is at least $u_B(R)$. By FKG the joint probability is at least
+$u_B(R)^{L^2/A}$, even when the boxes overlap.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.86\linewidth]{figures/tiling.pdf}
+\caption{Left, a seam divided into translates of one
+rectangle, with overlapping witness boxes shown in projection.
+Right, replacing one plaquette by the other five faces of its cube
+changes a filling by a cube boundary.}\label{fig:tiling}
+\end{figure}
+
+Choose a filling in each successful box. Subtract it from the oriented
+tile. The difference is a cycle in that box, hence the boundary of a
+cube chain there. Extending the cube coefficients by zero gives a
+function on dual vertices. The dual of the boundary is its gradient
+up to a common orientation sign, since the coefficient on a face is
+the difference of the incident cube coefficients. On open dual bonds
+the chosen filling has coefficient zero. Summing the gradients over
+tiles shows that $\alpha$ is a gradient on the open graph, hence
+$\mathcal C$ holds. We obtain
+\[
+ u_B(R)^{L^2/A}\le\phi_L(\mathcal C)\le e^{-cL^2},
+ \qquad (1-p)^A\le\E W\le e^{-cA},
+\]
+where the second pair follows by increasing $B$. The constant is
+independent of $B,m,n$.
+
+\phantomsection\label{def:arealimit}
+\begin{proof}[Proof of Theorem~\ref{thm:main}, area limit]
+Put
+$a=\inf_{i,j\ge1} f(i,j)/(ij)$. Filling all pieces of any rectangular
+partition fills the original boundary by cancellation. FKG, first for
+finite witnesses and then by increasing their boxes, bounds the cost
+by the sum of the piece costs. Pack $\lfloor m/i\rfloor\lfloor n/j\rfloor$
+rectangles of size $i$ by $j$ and use unit squares on the remainder,
+of area at most $in+jm$. The cost per unit square is at most
+$-\log(1-p)$. Dividing by $A$ and letting both sides grow gives
+$\limsup f/A\le f(i,j)/(ij)$ for every $i,j$. The lower bound by $a$
+holds by definition and $c\le a\le-\log(1-p)$. This proves the first
+limit since $p>p_c$ is equivalent to $\beta<\beta_D$.
+\end{proof}

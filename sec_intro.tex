@@ -1,0 +1,124 @@
+\begin{abstract}
+For the free cyclic Potts gauge model on $\Z^3$ with any integer
+$q\ge2$, we prove that the change from area to perimeter decay of rectangular
+Wilson loops occurs at the dual of the bulk random-cluster threshold.
+The negative logarithm of the expectation has a finite positive limit
+per unit area on one side and per unit perimeter on the other, whenever
+both side lengths diverge. Above the dual bond threshold we bound the
+probability of a compatible twist on a torus by comparing averages of
+Potts spins in adjacent blocks. Below that threshold we compare the
+probabilities of excluding local obstructions along separated intervals
+of the boundary.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+A Wilson loop measures circulation around a rectangle. Its expectation
+is the probability that random plaquettes fill the loop. When do
+alternative fillings reduce the cost of the flat rectangle from order
+area to order perimeter? We prove that the answer depends only on
+which side of the dual bulk threshold the coupling lies, provided
+both sides grow and the coupling is off criticality.
+
+\phantomsection\label{def:model}
+Write $G=\Z/q\Z$ with $q\ge2$ an integer. In a finite cubical box
+$B\subset\Z^3$ give each positively oriented unit edge $e$ a variable
+$\sigma_e\in G$, negated on reversal. Use uniform counting probability
+reweighted by
+\[
+ \prod_{z\in F(B)}(1+v\ind_{\{d\sigma(z)=0\}}),\qquad
+ v=e^\beta-1,\qquad 0<\beta<\infty .
+\]
+Here $F(B)$ consists of all unit squares (plaquettes) of the box and
+$d\sigma$ is the oriented sum on a square boundary. Free boundary
+conditions leave every edge variable unconstrained.
+\phantomsection\label{def:loop}
+For a coordinate rectangle $R$ of $m$ by $n$ unit squares orient it
+consistently and put
+\[
+ \gamma=\partial R,\quad W=W_\gamma=\exp(2\pi i\langle\sigma,\gamma\rangle/q),
+ \quad A=mn,\quad P=2(m+n),\quad f(m,n)=-\log\E W .
+\]
+The pairing sums signed edge values with multiplicity. The expectation
+is in the free limit over increasing boxes. Section~\ref{sec:dual}
+shows that it exists and is real and positive.
+
+\phantomsection\label{def:parameters}
+Let $p_c=p_c(q)$ be the bulk percolation threshold of the nearest-neighbor
+Fortuin--Kasteleyn (FK) random-cluster model of weight $q$ on $\Z^3$.
+We use $p$ for the dual bond parameter. Thus
+\[
+ w=\frac p{1-p}=\frac qv,\qquad p=\frac q{q+e^\beta-1},\qquad
+ \beta_D=\log\left(1+\frac{q(1-p_c)}{p_c}\right).
+\]
+\newpage
+\begin{theorem}\label{thm:main}
+For every integer $q\ge2$, in the free three-dimensional cyclic Potts
+gauge model, along any sequence of axis-parallel rectangles with
+$\min(m,n)\to\infty$,
+\[
+ \begin{aligned}
+ \frac{-\log\E W}{mn}&\longrightarrow a(\beta,q)\in(0,\infty)
+ &&(0<\beta<\beta_D),\\
+ \frac{-\log\E W}{2(m+n)}&\longrightarrow b(\beta,q)\in(0,\infty)
+ &&(\beta_D<\beta<\infty).
+ \end{aligned}
+\]
+\end{theorem}
+In particular, the same rate applies to squares and to rectangles
+whose sides grow at very different speeds. When the dual bonds percolate, filling many translates of the rectangle
+would allow a change of color across a torus seam. Such a change requires
+a connected set of exceptional blocks meeting every line
+normal to the seam. Its probability gives the area cost. When the dual
+bonds are subcritical, the clusters that can prevent a filling are
+typically small and close to the boundary. Long straight portions of
+that boundary then contribute a common cost per edge.
+
+\subsection*{Earlier results}
+For $q=2$, Bricmont, Lebowitz and Pfister~\cite{BLP} related the
+three-dimensional Wilson loop tension to the surface tension of the
+dual Ising model. Lebowitz and Pfister~\cite{LP} proved positivity of
+the latter throughout the ordered phase. Together with the perimeter
+results below, this already locates the transition for $q=2$.
+For sufficiently large $q$, Koteck\'y, Laanait, Messager and
+Ruiz~\cite{KLMR} proved a direct change from area to perimeter decay
+in three dimensions. Laanait, Messager and Ruiz~\cite{LMR} studied
+the discontinuity of the Wilson string tension in the four-dimensional
+large-$q$ model.
+
+Duncan and Schweinhart~\cite[Conjecture 4 and Theorems 5 and 7]{DS1}
+formulated the logarithmic limits, developed the prime-field filling
+representation and obtained results in the extreme regimes.
+\phantomsection\label{def:prior}
+Their codimension-two paper~\cite[Theorems 5 and 9, Lemmas 33--34
+and Proposition 35]{DS2} covers composite integers as well.
+It gives existence of the area rate as both sides diverge and positivity
+above the dual surface-tension threshold $p_{\mathrm{surf}}$, bounded above by
+the slab threshold $p_{\mathrm{slab}}$. Identification with a particular
+surface tension in their Proposition 35 uses uniqueness. Their subsequent
+work on correlations~\cite[p.~2]{DS3} describes the role of the slab
+condition for general $q$.
+
+For $p<p_c$, the bounds of~\cite[Proposition 40]{DS2} and
+local isolation give perimeter order. Theorem 41 of~\cite{DS2} gives a limiting
+rate for suitable rectangles, in particular when
+$\min(m,n)/\log\max(m,n)\to\infty$. Theorem 10 of~\cite{DS2} treats unrestricted
+growth for independent plaquettes. The exponential bound for a dual
+connection used here is due to Duminil-Copin, Raoufi and
+Tassion~\cite[Theorem 1.2]{DRT}.
+
+The two contributions of Theorem~\ref{thm:main} are positivity of the
+area rate throughout $p>p_c$ for every integer $q\ge2$, including $q=3$,
+and convergence to the perimeter rate under the sole growth hypothesis
+$\min(m,n)\to\infty$, including for $q=2$. The first follows directly
+from a periodic spin comparison and a tiling by free boxes. The second
+uses a multiplicative comparison for rare events in tubes. We leave
+$\beta=\beta_D$ aside.
+
+\subsection*{Plan of the proof}
+Sections~\ref{sec:dual} and~\ref{sec:bulk} give the finite duality
+and the bulk estimates. Section~\ref{sec:shift} compares twisted and
+ordinary spin sums. Section~\ref{sec:blocks} turns the comparison into
+a bound on simultaneous deviations of local averages. The area part
+of Theorem~\ref{thm:main} is proved in Section~\ref{sec:area}, and
+the perimeter part in Section~\ref{sec:perimeter}. A table of notation
+at the end of the paper lists the symbols.

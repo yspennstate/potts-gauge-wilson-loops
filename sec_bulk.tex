@@ -1,0 +1,218 @@
+\section{Bulk random-cluster estimates}\label{sec:bulk}
+\phantomsection\label{def:boundary}
+In~\eqref{eq:dual} conditioning on bonds outside a region identifies
+boundary vertices connected through the exterior. This follows by
+contracting the fixed open edges and dropping components disjoint
+from the region. Free means no identifications and wired means all
+boundary vertices identified. Paths in events use actual bonds unless
+explicitly stated otherwise. Opening odds are $w$ for already connected
+ends and $w/q$ otherwise. Section~\ref{sec:dual} therefore gives FKG
+and comparison in both $p$ and the boundary partition ordered
+by coarsening. \leavevmode\phantomsection\label{def:limits}Write $\phi^0_p$ and $\phi^1_p$ for the bulk free and wired laws. The free box laws increase locally and
+the wired ones decrease to the respective translation-invariant limits. The missing-face limit is $\phi^1_p$
+on the translated dual lattice. Indeed in any fixed interior box its
+law is at most the wired law there, while identifying all exterior
+endpoints of the whole finite graph dominates the restriction from
+any larger graph. Increase the interior box for the upper bound.
+
+\phantomsection\label{def:bulk}
+Write $x\leftrightarrow\infty$ for membership in an infinite open
+cluster. Define $p_c=\inf\{p:\phi^1_p(0\leftrightarrow\infty)>0\}$.
+Throughout, distance is the maximum norm unless specified, and $c,C_0$
+or $C_1,C_2,\ldots$ denote positive constants that may change from
+line to line and depend on fixed parameters. The bound $p_c>0$
+follows by counting at most $6^j$ simple paths of length $j$, each
+open with probability at most $p^j$. For $p_c<1$, restrict to a
+coordinate plane. A finite origin cluster there is surrounded by a
+closed-bond dual circuit. Indeed the boundary of the union of unit
+squares centered at its sites has even degrees and decomposes into
+simple circuits by splitting repeated vertices. A generic ray from
+the origin crosses this boundary an odd number of times, so one circuit
+surrounds it. A circuit of length $j$ lies within distance $j+1$ of
+the origin and hence has at most $(2j+4)^2 4^j$ choices. Its probability
+is at most $[q/(q+w)]^j$ by successive conditioning. The sum tends to
+zero as $p\uparrow1$.
+
+\subsection{Regular parameters and uniqueness}
+\phantomsection\label{def:regular}
+Call $p$ regular if the two limiting laws agree. To see density, let
+$\lambda=\log w$ and take the logarithm of the free FK partition sum
+on a cube divided by its vertex count. Adding one edge changes the
+logarithm by between zero and $\log(1+w)$. Tile a large cube by disjoint
+vertex cubes of side $j$ and isolated remainder vertices. For fixed $j$
+the remainder fraction vanishes and the fraction of omitted edges per
+vertex is at most $3/j+o(1)$. Thus the upper and lower limits differ
+by at most $3\log(1+w)/j$, giving a common limit as $j$ grows.
+Wiring changes the logarithm by at most the boundary size times $\log q$.
+
+The limit is convex in $\lambda$ since each second derivative before
+passage to the limit is the bond-count variance per site. At a
+differentiability point both first derivatives converge to the same
+value by the two difference quotient bounds. Each first derivative
+is the expected bond count per site. For an edge far from the boundary
+its free probability lies between the free probability in a fixed
+surrounding cube and the infinite free probability. The wired bounds
+are reversed. Letting the surrounding radius grow and using coordinate
+symmetry shows that the limiting derivatives are three times the
+respective single-edge probabilities. Ordered couplings in finite
+boxes have subsequential limits by diagonal selection on finite
+marginals. Equal one-edge means in such a coupling force equality
+edge by edge. Convex functions have at most countably many corners
+(the disjoint open slope gaps each contain a rational). Hence regular
+points are dense. Taking a regular point between $p_c$ and any $p>p_c$
+also proves equality of the free and wired thresholds.
+
+\phantomsection\label{def:mixing}
+The free law is mixing. For an increasing cylinder event $E$ fix a
+surrounding box $Q$ and take an increasing event $F$ outside $Q$.
+In larger finite boxes the conditional probability of $E$ given the
+exterior is at least its free value in $Q$. Apply this on $F^c$ and
+pass to the limit for cylinder $F$. Thus
+\[
+ 0\le \phi^0_p(E\cap F)-\phi^0_p(E)\phi^0_p(F)
+ \le \phi^0_p(E)-\phi^0_{Q,p}(E).
+\]
+Increase $Q$ and use that products of bits span all local functions.
+An invariant event has probability zero or one by approximating its
+indicator by local functions and translating one copy arbitrarily far.
+Such approximations exist since events approximable in probability
+by cylinders form a sigma algebra, by truncation of countable unions.
+
+We give the uniqueness argument of Burton and Keane~\cite{BK} for
+bonds. The number of infinite clusters is constant almost surely by
+invariance. A finite value greater than one is impossible. Some box
+would meet two with positive probability, and opening all its internal
+edges merges them without creating a new infinite cluster. Prescribing
+any fixed finite pattern on an event of positive probability gives
+positive probability to its modified configurations, since the two
+conditional bit probabilities are bounded away from zero. This bound
+passes from cylinders to exterior events by approximation.
+
+If infinitely many exist, some box meets three with positive probability.
+Take a simple infinite path in each (choose successive steps admitting
+arbitrarily long simple extensions). After the last exits there are
+three distinct infinite exterior components adjacent to the box.
+Fix three exit edges with this property on a positive probability
+event. Inside, connect their inner endpoints by a minimal tree and
+retain only that tree and the three exits among bonds meeting the box.
+The tree with the three exterior endpoints as leaves has a branch
+vertex whose deletion leaves at least three infinite parts of its
+cluster. Thus some vertex, and by translation every vertex, has a
+positive probability of this property.
+
+In a large cube take a spanning tree of each internal open component
+and prune to the minimal subtree joining its boundary sites, discarding
+components with fewer than two such sites. Each interior branch vertex
+of the stated kind still has degree at least three in the pruned tree.
+Indeed three paths to first boundary hits remain separated upon its
+deletion even in the full lattice, so the tree must join their boundary
+sites through it. A tree has at most as many vertices of degree at
+least three as leaves, by summing degrees. The total count is therefore
+bounded by the boundary size, contradicting the volume order of its
+expectation. At regular $p>p_c$ there is consequently a unique infinite
+cluster almost surely.
+
+\subsection{Exponential decay below the threshold}
+\phantomsection\label{def:arms}
+We give the decision-tree argument of Duminil-Copin, Raoufi and
+Tassion~\cite[Theorems 1.1--1.2 and Remark 2.2]{DRT} in the form
+needed here. Put $\Lambda_j=[-j,j]^3\cap\Z^3$ and let
+$h_j(\lambda)=\phi^1_p(0\leftrightarrow\partial\Lambda_j)$, with
+$h_0=1$. Here $\partial\Lambda_j$ is the vertex shell at distance $j$.
+We will use
+\begin{equation}\label{eq:tail}
+ h_j(\lambda)\le C_1 e^{-cj}\qquad(p<p_c).
+\end{equation}
+
+\phantomsection\label{def:tree}
+For a finite FK law $\mu$, an increasing indicator $g$ and an algorithm
+which determines it by asking for successive distinct bits, write
+$d_e$ for the probability of asking for $e$. Uniformly on a compact
+$\lambda$-interval,
+\begin{equation}\label{eq:tree}
+ \Var_\mu g\le C_1\sum_e d_e\Cov_\mu(g,\omega_e),
+\end{equation}
+where $\omega_e$ is the bond bit. First fix the independent random choices of the algorithm. Generate the bits in query order with independent
+\leavevmode\phantomsection\label{def:uniforms}uniforms $U_i$, setting a bit to one when $U_i$ exceeds its conditional
+probability of zero. After the stopping time $\tau$ complete the order
+deterministically. Call the result $X$. In this same order, fixed by
+$X$, resample sequentially using a second independent sequence $V_i$
+up to time $t$, the original $U_i$ for $t<i\le\tau$, and $V_i$ thereafter.
+Call the result $Y_t$. Then $g(Y_0)=g(X)$ and the last sample is
+independent of $X$ with law $\mu$, since for each fixed order the fresh
+sequential sample has that law.
+
+At a step $t\le\tau$ querying $e$, condition on $U_1,\ldots,U_{t-1}$.
+The two samples $Y_{t-1},Y_t$ use common uniforms except at step $t$.
+They lie between sequential samples with $e$ forced to zero and one
+from the outset, using the common uniforms off step $t$. This follows
+inductively from monotonicity in the past bits and from averaging the
+two conditionals when $e$ is still unknown. Each bounding sample has
+law $\mu(\cdot\mid\omega_e=i)$ for its prescribed $i$. Indeed, the
+prefix uses fresh $V$'s and the subsequent choice of index and of
+stream is made before seeing that step's uniforms. To verify this even for an adaptive order, start with a hidden
+configuration of the prescribed conditional law. At each chosen
+index read its bit, then generate the uniform in the interval that
+would yield that bit. Generate any unused fresh uniform independently.
+The revealed uniforms convey no information about the remaining
+configuration beyond the bits already read, since their conditional
+intervals depend only on those bits and their order. Inductively
+the next bit has its required conditional distribution. Mixing the
+two uniform intervals with their lengths as probabilities gives a
+fresh uniform on $[0,1]$. This reproduces the sampling procedure,
+including the choices of later indices.
+Thus the conditional expected absolute change of $g$ is bounded by
+the difference of the two conditional means, namely
+$\Cov_\mu(g,\omega_e)/\Var_\mu\omega_e$. The denominator is bounded
+below by the bit bounds. Summing changes gives~\eqref{eq:tree} since
+two independent copies disagree with probability $2\Var_\mu g$.
+Averaging restores randomized algorithms.
+
+\phantomsection\label{def:shell}
+In a wired cube $\Lambda_N$, $N>2j$, take $g$ to be the radius $j$
+event and denote its probability by $h_{j,N}$. Choose a shell (Figure~\ref{fig:shell}) uniformly
+from radii $1,\ldots,j$ and explore all clusters meeting it inside
+$\Lambda_j$, querying every incident internal bond at reached vertices.
+This determines $g$ since any witnessing path hits that shell. An
+edge can be queried only if an endpoint $x$ reaches the chosen shell
+of radius $k$, hence reaches distance $|\norm{x}_\infty-k|$.
+Each distance occurs at most twice per endpoint. Comparison with the
+wired cube of radius $N-j$ about that endpoint gives
+$d_e\le(4/j)\sum_{i=0}^j h_{i,N-j}$.
+Differentiating the finite sum gives
+$h'_{j,N}=\sum_e\Cov(g,\omega_e)$, and $1-h_{j,N}$ is bounded below
+by the probability that all six origin bonds are closed. Hence
+\[
+ h'_{j,N}\ge c j h_{j,N}\Big/\sum_{i=0}^j h_{i,N-j}.
+\]
+Integrate both this inequality and its version divided by $h_{j,N}$
+before letting $N$ grow. For fixed $j$ every term converges, the sums
+in denominators are at least one and $h_{j,N}$ is bounded below by
+the probability of a prescribed open path. Bounded convergence applies.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.72\linewidth]{figures/shell.pdf}
+\caption{A planar section of the exploration. Starting from
+the selected shell, the algorithm examines incident bonds even at
+vertices reached on the inner side. The indicated endpoint must travel
+at least the difference of the two radii.}\label{fig:shell}
+\end{figure}
+
+\phantomsection\label{def:sum}
+Write $S_j^*=\sum_{i=0}^j h_i$. Choose four log odds
+$\lambda_0<\lambda_1<\lambda_2<\lambda_3$ all below the critical
+log odds. Sum the integrated inequalities for $h_j/j$ from $1$ to $n$
+between $\lambda_2$ and $\lambda_3$. Since
+$S_j^*\le2S_{j-1}^*$,
+$h_j/S_j^*\ge\frac12\log(S_j^*/S_{j-1}^*)$. Consequently
+\[
+ \sum_{j=1}^n h_j(\lambda_3)/j
+ \ge (c/2)(\lambda_3-\lambda_2)\log S_n^*(\lambda_2).
+\]
+The left side is $o(\log n)$ by splitting at a fixed large index,
+as $h_j(\lambda_3)\downarrow0$. Thus $S_n^*(\lambda_2)\le\sqrt n$
+eventually. Integrating the logarithmic inequality between $\lambda_1$
+and $\lambda_2$ gives $h_n(\lambda_1)\le e^{-c'\sqrt n}$ for large $n$.
+Now $S_n^*(\lambda_1)$ is uniformly bounded. The same logarithmic
+inequality on $[\lambda_0,\lambda_1]$ yields~\eqref{eq:tail} at
+$\lambda_0$, which was arbitrary.

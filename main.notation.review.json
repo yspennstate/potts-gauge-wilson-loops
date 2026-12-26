@@ -1,0 +1,165 @@
+{
+ "source": "ade0716403e18f4ece4170dd20288262ff3c15abd7a788a559e3dffeb24fc44f",
+ "items": {
+  "70:target-row-30@def:bulk": {
+   "row": 30,
+   "reason": "The maximum norm and the two families of constants are fixed in words and symbols in the paragraph at the link."
+  },
+  "70:target-row-37@def:tree": {
+   "row": 37,
+   "reason": "Variance and covariance appear with the law as a subscript in the display of that paragraph."
+  },
+  "70:target-row-41@def:sum": {
+   "row": 41,
+   "reason": "The index i runs over the four ordered log odds written out in the sentence at the link."
+  },
+  "70:target-row-53@def:moment": {
+   "row": 53,
+   "reason": "The trace and determinant are the standard ones and enter in the bound that follows."
+  },
+  "70:target-row-61@def:label": {
+   "row": 61,
+   "reason": "The component, its root color and the residue are introduced in the sentences at the link."
+  },
+  "70:target-row-65@def:modulus": {
+   "row": 65,
+   "reason": "N counts the prescribed blocks named in the statement of the lemma next to the link."
+  },
+  "70:target-row-76@def:arealimit": {
+   "row": 76,
+   "reason": "The two side lengths and the infimum are written in the first line of that proof."
+  },
+  "70:target-row-86@def:tube": {
+   "row": 86,
+   "reason": "The single test opens the paragraph; the family and its tubes are introduced a few lines below it."
+  },
+  "64:\\lfloor@sec:perimeter": {
+   "row": 89,
+   "reason": "The integer part bracket counting intervals with their separation; standard notation."
+  },
+  "70:\\Z^3": {
+   "row": 2,
+   "reason": "The cubic lattice, in which the box lies."
+  },
+  "70:\\Z": {
+   "row": 1,
+   "reason": "The integers, used to form the color group."
+  },
+  "70:e^\\beta": {
+   "row": 4,
+   "reason": "The exponential of the coupling, as in the expansion weight."
+  },
+  "70:C_1": {
+   "row": 30,
+   "reason": "One of the positive constants."
+  },
+  "70:C_2": {
+   "row": 30,
+   "reason": "One of the positive constants."
+  },
+  "70:o": {
+   "row": 30,
+   "reason": "The usual Landau symbol for a term tending to zero."
+  },
+  "70:\\Var_\\mu": {
+   "row": 37,
+   "reason": "Variance under the law shown as subscript."
+  },
+  "70:\\Cov_\\mu": {
+   "row": 37,
+   "reason": "Covariance under the law shown as subscript."
+  },
+  "70:h_{i,N-j}": {
+   "row": 40,
+   "reason": "The wired radius probability at shifted radii."
+  },
+  "70:h'_{j,N}": {
+   "row": 40,
+   "reason": "The covariance sum formed from the same radius event."
+  },
+  "70:\\lambda_0": {
+   "row": 41,
+   "reason": "One of the four ordered log odds."
+  },
+  "70:\\lambda_1": {
+   "row": 41,
+   "reason": "One of the four ordered log odds."
+  },
+  "70:\\lambda_2": {
+   "row": 41,
+   "reason": "One of the four ordered log odds."
+  },
+  "70:\\lambda_3": {
+   "row": 41,
+   "reason": "One of the four ordered log odds."
+  },
+  "70:S_{j-1}": {
+   "row": 41,
+   "reason": "The partial sum at the previous index."
+  },
+  "70:S_n": {
+   "row": 41,
+   "reason": "The partial sum at index n."
+  },
+  "70:e^{-cL^2}": {
+   "row": 30,
+   "reason": "An exponential bound with a positive constant; no new symbol."
+  },
+  "70:\\mathbbR^q": {
+   "row": 45,
+   "reason": "The real space that carries the color basis."
+  },
+  "70:h_x": {
+   "row": 46,
+   "reason": "The auxiliary field at the site x."
+  },
+  "70:\\ind_\\mathcalC": {
+   "row": 44,
+   "reason": "The indicator of the compatibility event."
+  },
+  "70:M^3": {
+   "row": 57,
+   "reason": "A power of the coarse scale."
+  },
+  "70:M^2": {
+   "row": 57,
+   "reason": "A power of the coarse scale."
+  },
+  "70:Q_{j+1}": {
+   "row": 69,
+   "reason": "The next rectangle in the nested family."
+  },
+  "70:S_{W_0}": {
+   "row": 60,
+   "reason": "The mean spin over the pair of blocks."
+  },
+  "70:e^{-t\\etaV_*}": {
+   "row": 66,
+   "reason": "An exponential in the moment parameter, threshold and total volume."
+  },
+  "70:S_Q": {
+   "row": 60,
+   "reason": "The mean spin over a block."
+  },
+  "70:\\alpha'_{QQ'}": {
+   "row": 72,
+   "reason": "The coarse seam on the bond between two blocks."
+  },
+  "70:k^2": {
+   "row": 62,
+   "reason": "The square of the number of intervals per axis."
+  },
+  "70:L^2": {
+   "row": 42,
+   "reason": "The square of the even side."
+  },
+  "70:e^{-ch}": {
+   "row": 30,
+   "reason": "An exponential bound with a positive constant; no new symbol."
+  },
+  "70:e^{-cH_0}": {
+   "row": 85,
+   "reason": "An exponential bound in the clearance."
+  }
+ }
+}

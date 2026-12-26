@@ -1,0 +1,196 @@
+\section{Colors of large blocks}\label{sec:blocks}
+\phantomsection\label{def:scales}
+At our regular $p>p_c$ let $\theta$ be the common bulk probability
+of membership in the infinite cluster. Fix
+\[
+ \delta=\theta/100,\qquad \epsilon=\theta/1000,\qquad
+ \eta=\delta^2/512,\qquad 0<\rho<1,\qquad 2\rho^{1/16}<1/2.
+\]
+We choose a reach distance $s_0$, a fine length $r$, a buffer thickness
+$R_0$, a block length $M$ and finally $L$, in that order. All sizes
+of vertex rectangles count sites. We first describe a test on a tile
+$F$ with side lengths in $[r,2r]$.
+
+\subsection{A local test}
+\phantomsection\label{def:clean}
+Choose $s_0$ so that the probability of reaching distance $s_0$ is
+less than $\theta+\epsilon/2$, using continuity from above. Let $Y$
+be the sites of $F$ reaching that distance. Call $F$ clean if
+\begin{enumerate}[label=(\roman*)]
+\item $|Y|\le(\theta+\epsilon)|F|$, and
+\item some open component inside $F$ enlarged by $R_0$ in every direction (Figure~\ref{fig:buffer}) contains at least $(\theta-\epsilon)|F|$ sites of $F$.
+\end{enumerate}
+For every sufficiently large $r$ there is a finite $R_0\ge s_0$
+for which the conditional probability of failure given all bonds
+outside the enlarged tile is at most $\rho$ under $\phi_L$, once the
+enlargement embeds. This assertion is made before imposing $\mathcal C$.
+
+Indeed, under the common bulk law, the spatial averages of the reach
+and infinite-cluster indicators converge in mean square to their means,
+uniformly over the stated shapes. For the local indicator, split the
+variance sum at a fixed separation. Near pairs are a vanishing fraction
+and the other covariances are uniformly small by mixing. Approximate
+the infinite indicator in mean square by a fixed reach indicator,
+using contraction of averaging in mean square. Thus for large $r$
+failure of (i) and the event of having fewer than
+$(\theta-\epsilon)|F|$ infinite-cluster sites each have probability
+below $\rho/4$. At fixed $F$ the finitely many infinite-cluster sites
+are connected in some finite enlargement almost surely by uniqueness.
+Fix an inner enlargement giving failure of (ii) there with probability
+below $\rho/2$. Failure of (i) is increasing, so use wired conditions
+on a larger enlargement to bound it. Failure of the fixed inner test
+is decreasing, so use free conditions on the larger enlargement.
+By convergence of these two laws, the sum of the bounds is below
+$\rho$ for sufficiently large enlargement. Success of the inner test
+implies (ii) in the larger region. There are finitely many shapes at
+fixed $r$, so one $R_0$ works for all.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.79\linewidth]{figures/buffer.pdf}
+\caption{A fine tile and two enlargements, in section.
+The short reach test stops at distance $s_0$. Connections between
+sites of the tile may require paths far outside this neighborhood.}\label{fig:buffer}
+\end{figure}
+
+\phantomsection\label{def:frame}
+On a rectangular region unwrapped from the torus a flat frame means
+rotating the color at $x$ by $U_{t_x}$ where
+$t_y-t_x=-\alpha_{xy}$ internally. Sum along paths to obtain $t_x$,
+using zero square sums and the box identity of Section~\ref{sec:dual}.
+Frames on a connected overlap differ by a constant rotation.
+On $\mathcal C$ view each spin as a function $S_x$ of the independent
+root colors, with Hilbert norm $\norm{S_x}^2=E_D\norm{s_x}^2$.
+For any field, subscripts denoting sets indicate arithmetic averages
+in a specified frame.
+\phantomsection\label{def:label}
+\leavevmode\phantomsection\label{def:mean}For a finite set of sites $F$ write
+$S_F=|F|^{-1}\sum_{x\in F}S_x$ for the mean spin over $F$.
+For a component $J$ with root color $j_J$, its possible labels are
+\[
+ \theta(e_{j_J+l}-\bar e),\qquad l\in G.
+\]
+Different residues for one component are at distance $\sqrt2\,\theta$.
+Distinct components give distance $\sqrt{2(1-1/q)}\,\theta\ge\theta$
+by independence and centering. Rotation by $U_t$ adds $t$ to the residue.
+
+Increase $r$ before selecting $R_0$ so that
+$(2s_0+1)^3/r^3<\epsilon^2$. In a clean tile take the component of
+(ii) in the buffer frame. Every site of its intersection with $F$
+is in $Y$, since a ball of radius $s_0$ cannot contain that many sites.
+The spins there agree in the frame by path consistency. Their fraction
+differs from $\theta$ by at most $\epsilon$, and at most $2\epsilon|F|$
+other sites lie in $Y$. Each remaining site belongs to a whole torus
+component of size at most $(2s_0+1)^3$, since every escaping path
+would first hit the shell. If the counts of these sites by component
+are $n_J$, the squared norm of their contribution to the mean is at
+most $\sum_J n_J^2/|F|^2\le (2s_0+1)^3/|F|$. Indeed different
+components give orthogonal functions and each spin has norm at most one.
+Thus $S_F$ is within $4\epsilon<\delta$ of a label. This conclusion
+holds in every flat frame on $F$.
+
+\subsection{Joint probability estimates}
+\phantomsection\label{def:coarse}
+Partition each coordinate circle from zero into $k=\lfloor L/M\rfloor$
+intervals of lengths $M$ to $2M$, putting the remainder in the last.
+Take $k\ge6$. Subdivide each interval by the same rule with $r$.
+Products give blocks $Q$ and fine tiles $F$. Two distinct blocks are
+star neighbors if their cyclic index distances are at most one in
+all coordinates. Nearest neighbors differ by one step in one coordinate.
+Call $Q$ deficient if clean tiles cover less than half of it.
+
+\begin{lemma}\label{lem:deficient}
+For $N$ specified distinct blocks the probability under $\phi_L$ that
+all are deficient is at most $\exp(-cM^3N)$ for sufficiently large $M$
+depending only on $p,q,r,R_0$ and the fixed failure tolerance.
+\end{lemma}
+\begin{proof}
+Choose at least $N/27$ mutually non-star-neighboring blocks by deleting
+at most $27$ choices per selection. Their enlarged tiles in different
+blocks have disjoint buffers for $M>2R_0+2$. Within each block group
+\leavevmode\phantomsection\label{def:modulus}tile indices modulo $h_0=\lceil4R_0/r\rceil+6$ in each coordinate.
+Buffers in a class are disjoint, and each class has at least
+$(M/(4rh_0))^3$ members for large $M$ by rounding down the interval
+counts. Since tile volumes differ by at most a factor eight, deficiency
+requires at least a fraction $1/16$ of all tiles to fail, hence that
+fraction in some class. For any prescribed $u$ tiles with disjoint
+buffers the joint failure probability is at most $\rho^u$ by conditioning
+successively on the other buffers. For a class of size $j$ the union
+bound gives $2^j\rho^{j/16}$. For prescribed classes across selected
+blocks the same argument gives the product of these bounds, by choosing
+subsets and using the joint estimate on their union. Summing over
+$h_0^3$ choices per block costs a fixed factor per block, absorbed
+by the exponential for large $M$.
+\end{proof}
+
+\phantomsection\label{def:pair}
+For adjacent blocks let $W_0$ denote their union in a common flat
+frame, unwrapping at the seam when necessary. Its side lengths lie
+between $M$ and $4M$. For a list of vertex-disjoint such regions use
+the map $B_0$ that outputs $h_F-h_{W_0}$ at each site of $F\subset W_0$
+in that frame. Its kernel contains $\ker K_\alpha$, since zero energy
+forces equality in every local frame. Put $V_*=\sum_{W_0}|W_0|$.
+For $H$ of Section~\ref{sec:shift} we claim
+\begin{equation}\label{eq:trace}
+ \norm H\le C_1 M^2,\qquad \tr H\le C_1 V_*/r
+\end{equation}
+with $C_1$ depending only on $p,q$.
+
+\phantomsection\label{def:poincare}
+On any vertex box of longest side $l$, the squared deviations from
+the mean sum to at most $3l^2$ times the squared edge differences
+summed internally. In one dimension the sum equals $1/(2l)$ times
+the sum of squared differences over ordered pairs. Telescope each
+difference along the interval and apply Cauchy--Schwarz with at most
+$l$ terms. In three dimensions successively average in each coordinate.
+The three changes are orthogonal by nesting of the projection ranges,
+and previous averages contract each remaining directional difference
+by Jensen's inequality. The one-dimensional estimate on each line
+therefore gives the assertion. Averaging on fine tiles contracts the
+deviations from $h_{W_0}$. Internal energies of disjoint pairs sum
+to at most $\mathcal E_\alpha(h)$. Taking
+$h=(K_\alpha^+)^{1/2}u$ gives energy at most $\norm u^2$, proving
+the operator bound.
+
+\phantomsection\label{def:dyadic}
+Starting at $Q_0=F$ take nested boxes $Q_j$ in $W_0$, doubling each
+side count or capping it at the ambient length, extending on whichever
+sides have room (Figure~\ref{fig:dyadic}). Before reaching $W_0$ an uncapped length is at least
+$2^jr$, so $2^jr\le4M$ and every current length is at least $2^jr/4$.
+The next longest length is at most $2^{j+2}r$. Hence
+\[
+ \norm{h_{Q_j}-h_{Q_{j+1}}}
+ \le |Q_j|^{-1/2}
+ \left(\sum_{x\in Q_{j+1}}\norm{h_x-h_{Q_{j+1}}}^2\right)^{1/2}
+ \le C_2(2^jr)^{-1/2}\mathcal E_\alpha(h)^{1/2}.
+\]
+The geometric series gives $C_2 r^{-1/2}\mathcal E_\alpha(h)^{1/2}$
+for the full difference. With the preceding substitution each scalar
+row of $B_0(K_\alpha^+)^{1/2}$ has squared norm at most $C_2/r$.
+Summing over $qV_*$ rows and dividing by $\kappa$ proves~\eqref{eq:trace}.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.83\linewidth]{figures/dyadic.pdf}
+\caption{Nested rectangles for one pair of blocks, projected
+onto two axes. A side that reaches the boundary continues to grow at
+the other end until it fills the available interval.}\label{fig:dyadic}
+\end{figure}
+
+\leavevmode\phantomsection\label{def:rough}
+On $\mathcal C$ call a pair rough if
+\[
+ \sum_{F\subset W_0}|F|\,\norm{S_F-S_{W_0}}^2>\eta |W_0|
+\]
+and smooth otherwise. For a disjoint list the left sides sum to
+$E_D\norm{B_0s}^2$. Require $2C_1/r\le\eta/2$ in choosing $r$,
+which is possible before choosing $R_0$ by~\eqref{eq:trace}.
+Set $t=1/(4C_1M^2)$. Conditional Jensen, followed by
+\eqref{eq:sub} and~\eqref{eq:moment}, gives for $N$ listed pairs
+\begin{align*}
+ \phi_L(\mathcal C,\ \text{all pairs rough})
+ &\le e^{-t\eta V_*}\phi_L[\ind_{\mathcal C}
+          \exp(t E_D\norm{B_0s}^2)]\\
+ &\le e^{-t\eta V_*}\mathcal I_\alpha e^{t\norm{B_0s}^2}
+ \le e^{-t\eta V_*/2}\le e^{-cMN}.
+\end{align*}
+Here $t\eta V_*/2\ge cMN$ since $|W_0|\ge 2M^3$. No conditional estimate
+for tile failures given compatibility enters this bound.

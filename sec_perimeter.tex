@@ -1,0 +1,210 @@
+\section{Obstructions along the boundary}\label{sec:perimeter}
+\phantomsection\label{def:distance}
+Now $\beta_D<\beta<\infty$, so $0<p<p_c$. Write $\Pr$ for the
+infinite missing-face law. For faces use the maximum distance between
+their lower corners, the coordinatewise minima of their vertices.
+Adjacent faces have distance at most one. By the exponential reach estimate~\eqref{eq:tail} the
+probability of a missing path from a specified face to distance $h$
+is at most $C_1e^{-ch}$. Indeed consecutive faces correspond to bonds
+joined at dual vertices, and their endpoints lie within two units of
+the corresponding corners. A union over the two starting endpoints
+and a bounded adjustment of the radius suffice.
+
+\subsection{Localization and assignment}
+\phantomsection\label{def:witness}
+A witness for $R$ is a finite face cochain $u$ with connected support
+in $D$, $Cu=0$ at every cube and $\langle u,R\rangle\ne0$ in $G$.
+Then
+\begin{equation}\label{eq:obstruction}
+ \E W=\Pr(\text{no witness for }R).
+\end{equation}
+Indeed a finite filling subtracted from $R$ bounds a cube chain,
+against whose boundary $u$ vanishes. Since $u$ vanishes on the filling
+this contradicts the pairing. In the other direction fix $R$ and $h$.
+Finite-box failure gives a connected obstruction by Section~\ref{sec:dual}.
+It meets $R$, so either a missing path from some face of $R$ reaches
+distance $h$, or the obstruction lies inside the $h$-neighborhood of
+$R$. In boxes containing this neighborhood with a margin of two cubes
+the latter obstruction extends by zero. Both the first reach and the
+existence of such a local witness are cylinder events. Pass to the
+limit in the failure bound, paying at most $AC_1e^{-ch}$ for reach,
+then let $h$ tend to infinity. This proves~\eqref{eq:obstruction}
+before the rectangle grows.
+
+\phantomsection\label{def:hull}
+Use the same pairing test for an infinite coordinate half-plane of
+squares, always with finite $u$. Take the rectangular hull of the closed
+support faces, let $s$ be the length of its longest side, and pad it on
+every side by two units. The number $s$ is unchanged by reflections and
+coordinate permutations. The padded box meets
+the boundary of the tested surface. Otherwise, since it meets the
+surface and its plane section is connected, the pairing would be that
+with a whole plane. That pairing vanishes. Take a rectangle in the
+plane so large that the lateral faces of its extrusion miss the support,
+and extrude it beyond the support. The sum of $Cu$ in the prism is
+zero, and all boundary contributions except the original plane vanish.
+
+\phantomsection\label{def:mark}
+Mark the first unit boundary edge meeting the padded hull, ordered
+lexicographically by lower endpoint and then by direction. The choice
+is finite even on a line (Figure~\ref{fig:witness}). For any specified mark, a witness of size
+$s$ requires a missing face within $s+6$ of the mark connected to
+distance at least $(s-1)/2$ from that face, since two support faces
+have lower corners at distance at least $s-1$.
+A union over starting faces gives the following upper bound for the
+probability of any witness of size greater than $r$ at that mark,
+with $r$ now denoting a size cutoff.
+\begin{equation}\label{eq:delta}
+ \delta_r=\sum_{s>r}C_1(s+10)^3e^{-cs}\longrightarrow0 .
+\end{equation}
+There is no count of cochains in this bound. Forbidding witnesses is
+decreasing in $D$. Thus by FKG the probability of excluding all sizes
+above $r$ is at least $(1-\delta_r)^P$ when $\delta_r<1$. One may
+first impose finite upper cutoffs and use continuity from above.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.83\linewidth]{figures/witness.pdf}
+\caption{A dual circuit about a boundary edge crosses the
+half-plane once. Its four bonds correspond to the four faces incident
+to the edge. The padded hull can mark an earlier edge of the line.}\label{fig:witness}
+\end{figure}
+
+\subsection{The cost of a line interval}
+\phantomsection\label{def:line}
+For an interval $I$ of $\ell$ consecutive boundary edges of a half-plane
+let $A_r(I)$ exclude its witnesses of size at most $r$ marked in $I$.
+This test uses only faces within $R_r=r+10$ of $I$, called its test
+set $J$. Its probability is independent of the half-plane and location.
+Along one line the rule chooses the least tangential coordinate, and
+translations and coordinate permutations preserve this rule. To
+change the inward direction one may also reverse the normal to the
+boundary line within the plane. This leaves the tangential order
+unchanged. Reversing the surface orientation negates the pairing and
+preserves its nonvanishing. Put
+\[
+ a_r(\ell)=-\log\Pr(A_r(I)),\qquad
+ b_r=\lim_{\ell\to\infty}a_r(\ell)/\ell
+     =\inf_{\ell\ge1}a_r(\ell)/\ell .
+\]
+Indeed $|J|\le C_r\ell$ for a constant depending on $r$ and forcing all
+its dual bonds closed costs at most $-|J|\log(1-p)$. FKG on adjacent
+intervals makes $a_r$ subadditive. Dividing any length into multiples
+of a fixed length and a bounded remainder gives the infimum formula.
+Increasing the cutoff increases $b_r$.
+
+When $\min(m,n)>10R_r$, remove $3R_r$ edges from each end of every
+side. At remaining marks a padded hull of size at most $r$ cannot
+reach another side or the end of the half-plane boundary segment.
+The rectangle and corresponding half-plane therefore give the same
+pairing and the same first mark for every such candidate. Close all
+dual bonds within $R_r$ of the removed marks, at bounded cost depending
+on $r,p$. This excludes the small witnesses there. Combine the four
+remaining tests with these closures and the large-witness exclusions
+by FKG. Taking negative logarithms, dividing by $P$ and letting both
+sides grow gives
+\begin{equation}\label{eq:upper}
+ \limsup f(m,n)/P\le b_r-\log(1-\delta_r).
+\end{equation}
+Indeed the four lengths diverge and sum to $P-24R_r$.
+
+\subsection{A relative comparison}
+\phantomsection\label{def:tube}
+Let $T$ be a finite set of faces containing the $H_0$-neighborhood
+of $J$. Let $\mu_T$ be the law~\eqref{eq:dual} restricted to columns
+in $T$ with all incident bulk rows retained. It is obtained in a large
+box by setting all missing bits outside $T$ to zero. For $A_0=A_r(I)$
+and sufficiently large integer $H_0$ we have
+\begin{equation}\label{eq:relative}
+ \Pr(A_0)\ge\mu_T(A_0)e^{-|J|\rho_{H_0}},\qquad
+ \rho_{H_0}=-\log(1-C_1e^{-cH_0})\longrightarrow0 .
+\end{equation}
+For a finite collection of such tests with tubes $T_i$ having disjoint
+sets of incident cube rows,
+\begin{equation}\label{eq:separate}
+ \Pr\Bigl(\bigcap_i A_i\Bigr)\le\prod_i\mu_{T_i}(A_i).
+\end{equation}
+To prove~\eqref{eq:separate}, work in a finite box containing the tubes
+well inside. Conditioning the exterior of their union to have no missing
+faces increases this decreasing intersection probability. In the
+restricted matrix the images for different tubes lie on disjoint rows,
+so their orders multiply. This yields the product, and the limit gives
+the stated direction.
+
+\phantomsection\label{def:explore}
+For~\eqref{eq:relative} reveal all exterior bits in the finite box.
+Starting from all revealed missing faces, query unrevealed neighbors
+of missing faces until none remain, using a fixed order to resolve choices (Figure~\ref{fig:exploration}). Count a query even when its answer is zero. On any transcript
+that never queries $J$ the remaining set $V_0\subset T$ contains $J$.
+No revealed missing face shares a row with $V_0$. The transcript
+imposes only the revealed values, because the algorithm decides its
+next query from these alone. The image factorization therefore gives
+conditional law $\mu_{V_0}$. This is $\mu_T$ conditioned on zeros
+in $T\setminus V_0$, so the conditional probability of $A_0$ is at
+least $\mu_T(A_0)$.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.78\linewidth]{figures/exploration.pdf}
+\caption{Exploration from outside $T$ in a planar
+section of the dual graph. Inside $T$, ticks denote
+closed bonds queried next to open bonds. The other unrevealed bonds
+in $T$ form $V_0$. The test on $J$ is untouched.}\label{fig:exploration}
+\end{figure}
+
+For each face in $J$ forbid a missing path from any neighbor of that
+face to distance $H_0-2$ from the neighbor. Together these local
+events ensure no query of $J$. Indeed a first query would be made
+from a missing neighbor connected by missing faces to the exterior
+of $T$. Average the transcript estimate on the no-query event,
+lower bound its probability by that of the local exclusions, and take
+the bulk limit at fixed sets. Each exclusion has limiting probability
+at least $1-C_1e^{-cH_0}$ by bounded degree and~\eqref{eq:tail}.
+FKG for these decreasing events proves~\eqref{eq:relative}. In
+particular the comparison remains useful when the line test itself
+has exponentially small probability.
+
+\subsection{The perimeter limit}
+To obtain the lower bound on cost we keep separated intervals and
+discard the gaps between them. The intervals can be long compared
+with their separation even when the rectangle has very unequal sides.
+\begin{proof}[Proof of Theorem~\ref{thm:main}, perimeter limit]
+\phantomsection\label{def:gaps}
+Fix $r,H_0,\ell$ and put $g_0=10(R_r+H_0+2)$. On each side pack
+intervals of length $\ell$ separated by $g_0$ unused edges, leaving
+at least $g_0$ at both ends (Figure~\ref{fig:intervals}). For sufficiently large sides the tubes
+of radius $R_r+H_0$ have disjoint incident rows. On the same side
+and across a corner the separation follows from the gaps, and on
+opposite sides it follows from the divergent width. The number of
+intervals differs from $P/(\ell+g_0)$ by at most eight, since on
+a side of length $m$ we may use $\lfloor(m-g_0)/(\ell+g_0)\rfloor$
+intervals, and the same formula with $n$ on the other sides. Success
+implies all their line tests by local agreement and~\eqref{eq:obstruction}.
+Apply~\eqref{eq:separate} and then rearrange~\eqref{eq:relative}
+on each interval to obtain
+\[
+ \liminf f(m,n)/P\ge
+ \frac{a_r(\ell)-C_r\ell\rho_{H_0}}{\ell+g_0}.
+\]
+Send $\ell$ to infinity with $H_0$ fixed, then $H_0$ to infinity.
+The lower limit is at least every $b_r$. By~\eqref{eq:upper} at
+one large cutoff these increasing numbers are bounded. Taking
+$r\to\infty$ in both bounds proves convergence to $b=\lim_r b_r$.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.76\linewidth]{figures/intervals.pdf}
+\caption{Separated intervals on two adjacent sides.
+The smaller rectangles contain the test sets. The enlarged tubes
+must be separated even at the corner.}\label{fig:intervals}
+\end{figure}
+
+\phantomsection\label{def:isolation}
+Finally select boundary edges greedily so their incident face sets
+are disjoint. One choice rules out at most sixteen edges since four
+faces each have four edges. If all four faces at a chosen edge are
+missing, no filling can have the required coefficient there.
+Conditionally on any values outside that set, this event has probability
+at least $(1+v)^{-4}$ by the one-face odds in Section~\ref{sec:dual}
+and successive conditioning. Exposing the disjoint sets in order
+bounds the probability of avoiding all these events by
+$[1-(1+v)^{-4}]^{P/16}$ in every sufficiently large box.
+Passing to the limit gives $b>0$.
+\end{proof}

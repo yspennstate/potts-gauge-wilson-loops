@@ -1,0 +1,467 @@
+{
+  "labels": {
+    "def:arealimit": [
+      "6.2",
+      "14",
+      "section*.45"
+    ],
+    "def:arms": [
+      "3.2",
+      "6",
+      "section*.21"
+    ],
+    "def:bad": [
+      "6.1",
+      "12",
+      "section*.41"
+    ],
+    "def:boundary": [
+      "3",
+      "5",
+      "section*.16"
+    ],
+    "def:bulk": [
+      "3",
+      "5",
+      "section*.18"
+    ],
+    "def:chains": [
+      "2",
+      "2",
+      "section*.7"
+    ],
+    "def:clean": [
+      "5.1",
+      "9",
+      "section*.31"
+    ],
+    "def:coarse": [
+      "5.2",
+      "11",
+      "section*.35"
+    ],
+    "def:components": [
+      "2",
+      "4",
+      "section*.13"
+    ],
+    "def:distance": [
+      "7",
+      "14",
+      "section*.46"
+    ],
+    "def:dual": [
+      "2",
+      "3",
+      "section*.12"
+    ],
+    "def:dyadic": [
+      "5.2",
+      "11",
+      "section*.39"
+    ],
+    "def:expansion": [
+      "2",
+      "3",
+      "section*.9"
+    ],
+    "def:explore": [
+      "7.3",
+      "16",
+      "section*.52"
+    ],
+    "def:frame": [
+      "5.1",
+      "10",
+      "section*.32"
+    ],
+    "def:free": [
+      "2",
+      "3",
+      "section*.11"
+    ],
+    "def:gaps": [
+      "7.4",
+      "17",
+      "section*.53"
+    ],
+    "def:good": [
+      "6.1",
+      "12",
+      "section*.42"
+    ],
+    "def:hull": [
+      "7.1",
+      "15",
+      "section*.48"
+    ],
+    "def:isolation": [
+      "7.4",
+      "17",
+      "section*.54"
+    ],
+    "def:label": [
+      "5.1",
+      "10",
+      "section*.33"
+    ],
+    "def:limits": [
+      "3",
+      "5",
+      "section*.17"
+    ],
+    "def:line": [
+      "7.2",
+      "15",
+      "section*.50"
+    ],
+    "def:loop": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "def:mark": [
+      "7.1",
+      "15",
+      "section*.49"
+    ],
+    "def:mean": [
+      "5.1",
+      "10",
+      "section*.34"
+    ],
+    "def:mixing": [
+      "3.1",
+      "6",
+      "section*.20"
+    ],
+    "def:model": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "def:modulus": [
+      "5.2",
+      "11",
+      "section*.36"
+    ],
+    "def:moment": [
+      "4",
+      "9",
+      "section*.29"
+    ],
+    "def:odds": [
+      "2",
+      "3",
+      "section*.10"
+    ],
+    "def:pair": [
+      "5.2",
+      "11",
+      "section*.37"
+    ],
+    "def:parameters": [
+      "1",
+      "1",
+      "section*.3"
+    ],
+    "def:poincare": [
+      "5.2",
+      "11",
+      "section*.38"
+    ],
+    "def:prior": [
+      "1",
+      "2",
+      "section*.5"
+    ],
+    "def:prism": [
+      "2",
+      "3",
+      "section*.8"
+    ],
+    "def:reflect": [
+      "4",
+      "8",
+      "section*.28"
+    ],
+    "def:regular": [
+      "3.1",
+      "5",
+      "section*.19"
+    ],
+    "def:rough": [
+      "5.2",
+      "12",
+      "section*.40"
+    ],
+    "def:scales": [
+      "5",
+      "9",
+      "section*.30"
+    ],
+    "def:shell": [
+      "3.2",
+      "7",
+      "section*.24"
+    ],
+    "def:spin": [
+      "4",
+      "8",
+      "section*.27"
+    ],
+    "def:sum": [
+      "3.2",
+      "7",
+      "section*.25"
+    ],
+    "def:test": [
+      "2",
+      "4",
+      "section*.14"
+    ],
+    "def:torus": [
+      "4",
+      "8",
+      "section*.26"
+    ],
+    "def:transfer": [
+      "6.2",
+      "13",
+      "section*.44"
+    ],
+    "def:tree": [
+      "3.2",
+      "6",
+      "section*.22"
+    ],
+    "def:tube": [
+      "7.3",
+      "16",
+      "section*.51"
+    ],
+    "def:uniforms": [
+      "3.2",
+      "7",
+      "section*.23"
+    ],
+    "def:wall": [
+      "6.1",
+      "13",
+      "section*.43"
+    ],
+    "def:witness": [
+      "7.1",
+      "14",
+      "section*.47"
+    ],
+    "sec:area": [
+      "6",
+      "12",
+      "section.6"
+    ],
+    "sec:blocks": [
+      "5",
+      "9",
+      "section.5"
+    ],
+    "sec:bulk": [
+      "3",
+      "5",
+      "section.3"
+    ],
+    "sec:dual": [
+      "2",
+      "2",
+      "section.2"
+    ],
+    "sec:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:perimeter": [
+      "7",
+      "14",
+      "section.7"
+    ],
+    "sec:shift": [
+      "4",
+      "8",
+      "section.4"
+    ],
+    "thm:main": [
+      "1",
+      "2",
+      "theorem.1"
+    ]
+  },
+  "pdf": "6483c0039ce7c71214a7cec853e4901494493b7d32273df2c268ccbde912317d",
+  "review": {
+    "items": {
+      "64:\\lfloor@sec:perimeter": {
+        "reason": "The integer part bracket counting intervals with their separation; standard notation.",
+        "row": 89
+      },
+      "70:C_1": {
+        "reason": "One of the positive constants.",
+        "row": 30
+      },
+      "70:C_2": {
+        "reason": "One of the positive constants.",
+        "row": 30
+      },
+      "70:L^2": {
+        "reason": "The square of the even side.",
+        "row": 42
+      },
+      "70:M^2": {
+        "reason": "A power of the coarse scale.",
+        "row": 57
+      },
+      "70:M^3": {
+        "reason": "A power of the coarse scale.",
+        "row": 57
+      },
+      "70:Q_{j+1}": {
+        "reason": "The next rectangle in the nested family.",
+        "row": 69
+      },
+      "70:S_Q": {
+        "reason": "The mean spin over a block.",
+        "row": 60
+      },
+      "70:S_n": {
+        "reason": "The partial sum at index n.",
+        "row": 41
+      },
+      "70:S_{W_0}": {
+        "reason": "The mean spin over the pair of blocks.",
+        "row": 60
+      },
+      "70:S_{j-1}": {
+        "reason": "The partial sum at the previous index.",
+        "row": 41
+      },
+      "70:\\Cov_\\mu": {
+        "reason": "Covariance under the law shown as subscript.",
+        "row": 37
+      },
+      "70:\\Var_\\mu": {
+        "reason": "Variance under the law shown as subscript.",
+        "row": 37
+      },
+      "70:\\Z": {
+        "reason": "The integers, used to form the color group.",
+        "row": 1
+      },
+      "70:\\Z^3": {
+        "reason": "The cubic lattice, in which the box lies.",
+        "row": 2
+      },
+      "70:\\alpha'_{QQ'}": {
+        "reason": "The coarse seam on the bond between two blocks.",
+        "row": 72
+      },
+      "70:\\ind_\\mathcalC": {
+        "reason": "The indicator of the compatibility event.",
+        "row": 44
+      },
+      "70:\\lambda_0": {
+        "reason": "One of the four ordered log odds.",
+        "row": 41
+      },
+      "70:\\lambda_1": {
+        "reason": "One of the four ordered log odds.",
+        "row": 41
+      },
+      "70:\\lambda_2": {
+        "reason": "One of the four ordered log odds.",
+        "row": 41
+      },
+      "70:\\lambda_3": {
+        "reason": "One of the four ordered log odds.",
+        "row": 41
+      },
+      "70:\\mathbbR^q": {
+        "reason": "The real space that carries the color basis.",
+        "row": 45
+      },
+      "70:e^\\beta": {
+        "reason": "The exponential of the coupling, as in the expansion weight.",
+        "row": 4
+      },
+      "70:e^{-cH_0}": {
+        "reason": "An exponential bound in the clearance.",
+        "row": 85
+      },
+      "70:e^{-cL^2}": {
+        "reason": "An exponential bound with a positive constant; no new symbol.",
+        "row": 30
+      },
+      "70:e^{-ch}": {
+        "reason": "An exponential bound with a positive constant; no new symbol.",
+        "row": 30
+      },
+      "70:e^{-t\\etaV_*}": {
+        "reason": "An exponential in the moment parameter, threshold and total volume.",
+        "row": 66
+      },
+      "70:h'_{j,N}": {
+        "reason": "The covariance sum formed from the same radius event.",
+        "row": 40
+      },
+      "70:h_x": {
+        "reason": "The auxiliary field at the site x.",
+        "row": 46
+      },
+      "70:h_{i,N-j}": {
+        "reason": "The wired radius probability at shifted radii.",
+        "row": 40
+      },
+      "70:k^2": {
+        "reason": "The square of the number of intervals per axis.",
+        "row": 62
+      },
+      "70:o": {
+        "reason": "The usual Landau symbol for a term tending to zero.",
+        "row": 30
+      },
+      "70:target-row-30@def:bulk": {
+        "reason": "The maximum norm and the two families of constants are fixed in words and symbols in the paragraph at the link.",
+        "row": 30
+      },
+      "70:target-row-37@def:tree": {
+        "reason": "Variance and covariance appear with the law as a subscript in the display of that paragraph.",
+        "row": 37
+      },
+      "70:target-row-41@def:sum": {
+        "reason": "The index i runs over the four ordered log odds written out in the sentence at the link.",
+        "row": 41
+      },
+      "70:target-row-53@def:moment": {
+        "reason": "The trace and determinant are the standard ones and enter in the bound that follows.",
+        "row": 53
+      },
+      "70:target-row-61@def:label": {
+        "reason": "The component, its root color and the residue are introduced in the sentences at the link.",
+        "row": 61
+      },
+      "70:target-row-65@def:modulus": {
+        "reason": "N counts the prescribed blocks named in the statement of the lemma next to the link.",
+        "row": 65
+      },
+      "70:target-row-76@def:arealimit": {
+        "reason": "The two side lengths and the infimum are written in the first line of that proof.",
+        "row": 76
+      },
+      "70:target-row-86@def:tube": {
+        "reason": "The single test opens the paragraph; the family and its tubes are introduced a few lines below it.",
+        "row": 86
+      }
+    },
+    "source": "ade0716403e18f4ece4170dd20288262ff3c15abd7a788a559e3dffeb24fc44f"
+  },
+  "source": "ade0716403e18f4ece4170dd20288262ff3c15abd7a788a559e3dffeb24fc44f",
+  "version": "1.0"
+}

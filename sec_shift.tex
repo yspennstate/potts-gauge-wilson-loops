@@ -1,0 +1,105 @@
+\section{A shifted spin sum}\label{sec:shift}
+\phantomsection\label{def:torus}
+Take an even $L\ge6$ and the nearest-neighbor torus
+$\mathbb T_L=(\Z/L\Z)^3$, represented by coordinates $0,\ldots,L-1$.
+Let $\phi_L$ be ordinary FK on this graph with parameters $p,q$.
+We use this auxiliary bond law directly. Put $\alpha_{xy}=1$ on
+positive third-coordinate edges from $L-1$ to $0$, zero on the remaining
+positive edges, and negate on reversal. This seam has zero sum around
+each square. Write $\mathcal C$ for compatibility, the event that
+every closed walk of open bonds has sum of $\alpha$ equal to zero in
+$G$. Our aim in Sections~\ref{sec:shift}--\ref{sec:area} is
+\begin{equation}\label{eq:wall}
+ \phi_L(\mathcal C)\le e^{-cL^2}\quad(p_c<p<1,\ L\text{ sufficiently large and even}).
+\end{equation}
+We first take $p$ regular.
+
+\phantomsection\label{def:spin}
+Let $e_j$ be the coordinate vectors of $\mathbb R^q$ indexed by $j\in G$,
+$\bar e=q^{-1}\sum_j e_j$, and $U_l e_j=e_{j+l}$. For spins
+$s_x=e_{j_x}-\bar e$, an arbitrary real $q$-vector field $h$ and
+$\kappa=-\log(1-p)$ put
+\[
+ \mathcal E_\alpha(h)=\sum_{xy}\norm{h_y-U_{\alpha_{xy}}h_x}^2
+   =\langle h,K_\alpha h\rangle,\qquad
+ Z_\alpha(h)=\sum_s e^{-\kappa\mathcal E_\alpha(s+h)/2}.
+\]
+Use Euclidean norms and inner products summed over sites, counting
+each bond once. At zero field a bond contributes
+$e^{-\kappa}(1+w\ind_{\{j_y=j_x+\alpha_{xy}\}})$.
+For any open graph the constraints can be solved precisely on
+$\mathcal C$, by summing along paths from one root per component.
+Then root colors are independent uniform residues. Denote their
+expectation by $E_D$. For a spin observable $F$, expansion gives
+\begin{equation}\label{eq:sub}
+ \mathcal I_\alpha F:=
+ \frac{\sum_s F(s)e^{-\kappa\mathcal E_\alpha(s)/2}}{Z_0(0)}
+ =\phi_L[\ind_{\mathcal C}E_D F],\qquad
+ \mathcal I_\alpha 1=\phi_L(\mathcal C).
+\end{equation}
+In particular the denominator is the untwisted sum.
+
+\begin{lemma}\label{lem:gauss}
+For every $h$, $Z_\alpha(h)\le Z_0(0)$.
+\end{lemma}
+\begin{proof}
+Cut through the seam and halfway around the torus in the same
+direction. Reflection interchanges the two halves (Figure~\ref{fig:reflection}). Each crossing
+\leavevmode\phantomsection\label{def:reflect}interaction is the kernel
+$\exp(-\kappa\norm{u-v}^2/2)$ on the two endpoint vectors $s+h$,
+one rotated at the seam. It is the inner product of
+$\exp(i\langle g,u\rangle)$ and $\exp(i\langle g,v\rangle)$ in the
+space of square-integrable functions of a centered Gaussian $g$ of
+covariance $\kappa I$, by the Gaussian integral. Use an independent
+Gaussian per crossing edge. On each half multiply the corresponding
+functions, multiply by the internal spin weight and sum over that
+half's spins. The inner product of the two sums is $Z_\alpha(h)$.
+In each squared norm both endpoints at a seam have the same rotation,
+which cancels. All internal edges reflect to ordinary edges.
+Cauchy--Schwarz therefore bounds the sum by the geometric mean of
+two untwisted sums with fields obtained by reflecting each half into
+the other.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.82\linewidth]{figures/reflection.pdf}
+\caption{A section of an even torus cut through two
+sets of bonds. The left and right copies of the seam represent the
+same cut. Reflecting the first half pairs two equally rotated vectors
+at that cut.}\label{fig:reflection}
+\end{figure}
+
+For the untwisted sum this argument applies at any bond midpoint along
+any axis. Adding a constant field changes nothing. On fields of mean
+zero the energy is positive definite by connectedness. The sum tends
+to zero at infinity there, since there are finitely many spin fields.
+Choose a maximizing field with as many equal neighboring values as
+possible. If an edge has unequal values, cut through it. Both reflected
+fields maximize, by the geometric mean bound, and can be recentered.
+Across the two copies every internal equality occurs twice, and every
+crossing edge becomes equal in both. The sum of the equality counts
+strictly increases over twice the old count, a contradiction. Thus
+the maximum is attained at zero, proving the lemma.
+\end{proof}
+
+\phantomsection\label{def:moment}
+Let $K_\alpha^+$ invert $K_\alpha$ on the orthogonal complement of its
+kernel and vanish on the kernel. For a linear map $B_0$ to a finite
+Euclidean space killing this kernel put
+$H=\kappa^{-1}B_0K_\alpha^+B_0^*$, where the star denotes transpose.
+For any output vector $u$, $B_0^*u$ is in the range of $K_\alpha$.
+Substituting $h=-K_\alpha^+B_0^*u/\kappa$ into Lemma~\ref{lem:gauss}
+and expanding the square gives
+\[
+ \mathcal I_\alpha e^{\langle u,B_0s\rangle}
+ \le e^{\langle u,Hu\rangle/2}.
+\]
+Integrate with $u=\sqrt{2t}\,g$ for a standard Gaussian vector $g$.
+There are finitely many spins. Diagonalizing $H$ and integrating in
+each coordinate gives, for $t>0$ with $2t\norm H\le1/2$,
+\begin{equation}\label{eq:moment}
+ \mathcal I_\alpha e^{t\norm{B_0s}^2}
+ \le \det(I-2tH)^{-1/2}\le e^{2t\tr H}.
+\end{equation}
+Here the matrix norm is the operator norm and
+$-\log(1-x)\le2x$ on $[0,1/2]$. The left side still includes the
+probability of compatibility.

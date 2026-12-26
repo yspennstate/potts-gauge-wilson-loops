@@ -1,0 +1,142 @@
+\section{Open problems}\label{sec:open}
+\begin{enumerate}[leftmargin=*,itemsep=.7em]
+\item For $q=3$, is the free square area rate strictly positive at
+$\beta_D$? The proof of~\eqref{eq:wall} passes to a smaller regular
+supercritical parameter. At the endpoint there is no such parameter.
+
+\item For $q=2$, does the negative logarithm of the free square loop
+expectation divided by its perimeter have a finite limit at $\beta_D$?
+The line argument needs a summable bound after charging long
+obstructions to a boundary edge. The subcritical estimate
+\eqref{eq:tail} supplies no such bound at equality.
+
+\item At fixed $0<\beta<\beta_D$, does
+$(f(n,n)-a(\beta,q)n^2)/(4n)$ converge to a finite limit?
+Tiling bounds the cost from above by the sum of the tile costs.
+It gives no matching estimate for the saving along their common sides.
+
+\item At fixed $\beta>\beta_D$, does $f(n,n)-4nb(\beta,q)$ converge
+to a finite corner correction? The gaps in the interval comparison
+are negligible after division by $n$. Their total cost need not
+vanish on the scale of a constant.
+
+\item For $p_c<p<1$, is there a limit of
+$-L^{-2}\log\phi_L(\mathcal C)$ along even $L$, and does it equal
+$a(\beta,q)$ at the corresponding dual coupling? The tiling argument
+compares this quantity to finite filling costs in one direction.
+Compatibility only provides a single potential on the open graph.
+It does not provide fillings confined to the individual boxes.
+\end{enumerate}
+
+\section*{Code availability}
+The source of this paper and the script that draws its figures are at
+\url{https://github.com/yspennstate/potts-gauge-wilson-loops}. The Math Brain program within which
+the research was done is described at \url{https://github.com/yspennstate/math-brain-public}.
+
+\section*{Acknowledgments}
+This research was carried out within the Math Brain program~\cite{shmalo_math_brain_github,shmalo_math_brain_zenodo} and the Brain framework~\cite{shmalo_brain_framework_github}, a multi-agent research environment built and run with Claude, Codex, and Gemini agents, together with the public Math Brain Atlas (\url{https://yspennstate.github.io/math-brain/}).
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by the Simons Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19 and ISF Grant 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+The author holds equity in Convex Nexus Capital and has a management role at Convex Nexus Capital. Convex Nexus Capital is included in the funding declaration above.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+Five AI agents worked on this paper, one after another, in separate
+sessions. They passed their work on as written reports and messages.
+
+A research agent (OpenAI Codex, \texttt{gpt-6.3-astra}, high reasoning
+effort) developed the theorem and its proof from the question it was given.
+A second agent of the same kind, started without the first agent's
+working history, read the proof as a referee. It went through the finite
+duality, the spin comparison, the block estimates and both limit
+arguments, compared the statements with the literature, and marked the
+steps used here as correct. It also recorded two limits of the method:
+no conclusion is drawn for rectangles of fixed width, or for weights $q$
+that are not integers. The referee and the research agent belong to the
+same model family, so the check is not fully independent.
+
+A third Codex agent wrote the manuscript from the two reports, wrote the
+Python script that draws the figures, and checked the finite example
+of Section~\ref{sec:dual} and a few small grid identities by exact
+enumeration. Those computations illustrate the argument and are not
+part of any proof. A Claude agent
+(Anthropic, \texttt{claude-sonnet-5-6}) then revised the table of notation
+and the places it links to, and added the definition of the block mean.
+A second Claude agent of the same model, working separately from the drafting of the manuscript, checked the proofs by hand and recomputed the finite
+example; the definition of the size of a witness in
+Section~\ref{sec:perimeter} was revised following its reading.
+
+The results of earlier authors that the proof uses are cited where they
+are used; the introduction says which statements were known before. The
+large-$q$ statement of~\cite{KLMR} was checked only against that paper's abstract. No proof assistant was used. The author set the research direction and priorities. The author takes full responsibility for the paper.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{BLP}
+J.~Bricmont, J.~L. Lebowitz and C.~E. Pfister,
+\emph{On the surface tension of lattice systems},
+\href{https://doi.org/10.1111/j.1749-6632.1980.tb18021.x}{Ann. New York Acad. Sci. 337 (1980), 214--223}.
+
+\bibitem{BK}
+R.~M. Burton and M.~Keane,
+\emph{Density and uniqueness in percolation},
+\href{https://sites.math.northwestern.edu/~auffing/papers/BurtonKeane.pdf}{Comm. Math. Phys. 121 (1989), 501--505}.
+
+\bibitem{DRT}
+H.~Duminil-Copin, A.~Raoufi and V.~Tassion,
+\emph{Sharp phase transition for the random-cluster and Potts models via decision trees},
+\href{https://doi.org/10.4007/annals.2019.189.1.2}{Ann. of Math. 189 (2019), 75--99},
+\href{https://arxiv.org/abs/1705.03104}{arXiv:1705.03104}.
+
+\bibitem{DS1}
+P.~Duncan and B.~Schweinhart,
+\emph{Topological phases in the plaquette random-cluster model and Potts lattice gauge theory},
+\href{https://doi.org/10.1007/s00220-025-05322-5}{Comm. Math. Phys. 406 (2025), article 145},
+\href{https://arxiv.org/abs/2207.08339}{arXiv:2207.08339}.
+
+\bibitem{DS2}
+P.~Duncan and B.~Schweinhart,
+\emph{A sharp deconfinement transition for Potts lattice gauge theory in codimension two},
+\href{https://doi.org/10.1007/s00220-025-05338-x}{Comm. Math. Phys. 406 (2025), article 164},
+\href{https://arxiv.org/abs/2308.07534}{arXiv:2308.07534}.
+
+\bibitem{DS3}
+P.~Duncan and B.~Schweinhart,
+\emph{A topological formula for Potts lattice gauge theory correlations},
+preprint (2026), \href{https://arxiv.org/abs/2607.02434}{arXiv:2607.02434}.
+
+\bibitem{KLMR}
+R.~Koteck\'y, L.~Laanait, A.~Messager and J.~Ruiz,
+\emph{The $q$-state Potts model in the standard Pirogov--Sinai theory:
+surface tensions and Wilson loops},
+\href{https://doi.org/10.1007/BF01020292}{J. Stat. Phys. 58 (1990), 199--248}.
+
+\bibitem{LMR}
+L.~Laanait, A.~Messager and J.~Ruiz,
+\emph{Discontinuity of the Wilson string tension in the 4-dimensional lattice pure gauge Potts model},
+\href{https://doi.org/10.1007/BF02124333}{Comm. Math. Phys. 126 (1989), 103--131}.
+
+\bibitem{LP}
+J.~L. Lebowitz and C.~E. Pfister,
+\emph{Surface tension and phase coexistence},
+\href{https://doi.org/10.1103/PhysRevLett.46.1031}{Phys. Rev. Lett. 46 (1981), 1031}.
+
+\bibitem{shmalo_math_brain_github}
+Y.~Shmalo,
+\emph{Math Brain: description of the method},
+2026, \url{https://github.com/yspennstate/math-brain-public}.
+
+\bibitem{shmalo_math_brain_zenodo}
+Y.~Shmalo,
+\emph{Math Brain: shared, auditable memory for multi-agent mathematical research},
+November 2026, \url{https://doi.org/10.5281/zenodo.24156239}.
+
+\bibitem{shmalo_brain_framework_github}
+Y.~Shmalo,
+\emph{Brain Framework: description of the method},
+2026, \url{https://github.com/yspennstate/brain-framework-public}.
+\end{thebibliography}
+
+\input{sec_notation}
