@@ -22,3 +22,5 @@ pdflatex main.tex
 The figure script needs Python 3 with matplotlib.
 
 Paper: [main.pdf](main.pdf)
+
+DOI: [10.5281/zenodo.25653051](https://doi.org/10.5281/zenodo.25653051)
